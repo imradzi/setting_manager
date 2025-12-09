@@ -1,0 +1,13 @@
+build/
+build-release/
+.vscode/settings.json
+tags
+.cache/
+test/
+bld/
+run/
+.clangd/
+.nvimlog
+.vscode
+.metadata
+*.lock

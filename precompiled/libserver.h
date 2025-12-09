@@ -1,0 +1,46 @@
+
+#pragma once
+#include "jsonval.h"
+#include "ppos.grpc.pb.h"
+#include "ppos.pb.h"
+#include "wx/cmdline.h"
+#include "wx/dir.h"
+#include "wx/filename.h"
+#include "wx/stdpaths.h"
+#include <boost/algorithm/string.hpp>
+#include <boost/tokenizer.hpp>
+#include <boost/json.hpp>
+#include <nlohmann/json.hpp>
+#include <chrono>
+#include <cmath>
+#include <filesystem>
+#include <fmt/format.h>
+#include <fmt/xchar.h>
+#include <grpc/grpc.h>
+#include <grpcpp/grpcpp.h>
+#include <grpcpp/security/server_credentials.h>
+#include <grpcpp/server_builder.h>
+#include <grpcpp/server_context.h>
+#include <grpcpp/server.h>
+#include <iostream>
+#include <memory>
+#include <string>
+#include <thread>
+#include <vector>
+
+#include "logger.h"
+#include "eventbroadcaster.h"
+#include "global.h"
+#include "serverkeyrecord.h"
+#include "PharmacyDB.h"
+#include "GlobalDB.h"
+#include "GenericKedaiRuncitDB.h"
+#include "GenericMain.h"
+#include "MACAddressUtility.h"
+#include "ServerManager.h"
+#include "SessionPool.h"
+#include "GetStock.h"
+#include "StockMovement.h"
+#include "beast.h"
+
+#include "gRPC_Server.h"

@@ -1,0 +1,3 @@
+clear
+cd build-release
+cmake --build . --config Release --target setting_manager
